@@ -1,3 +1,5 @@
+
+
 # wally.nvim
 Neovim colorscheme based on pywal
 
@@ -52,7 +54,7 @@ vim.cmd[[colorscheme wally]]
 " Example config in VimScript
 let g:wally_wal_dir = "~/.cache/wal"
 let g:wally_italic_functions = 1
-let g:wally_sidebars =  [ "qf", "vista_kind", "terminal" "Nvimtree" "Trouble", "packer", ]
+let g:wally_sidebars =  [ "qf", "vista_kind", "terminal", "Nvimtree", "Trouble", "packer", ]
 
 " Load the colorscheme
 colorscheme wally
